@@ -12,7 +12,7 @@ jobs:
       - name: Set up aqua
         uses: aquaproj/aqua-installer@966f80266c2191b1b85ff936343ebb7b6d5b9ac1 # v4.2.1
         with:
-          aqua_version: v2.66.6
+          aqua_version: v2.66.7
 
       - name: Run golangci-lint
         run: golangci-lint run
